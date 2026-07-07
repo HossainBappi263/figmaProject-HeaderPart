@@ -50,14 +50,21 @@ align-items: center;
     font-size: 16px;
     color: #dddddd;
     font-weight: 400;
-      font-family: "Inter", sans-serif;
+    font-family: "Inter", sans-serif;
 
 }
-.icons i{
-    color: white;
+.icons{
+    display: flex;
+    align-items: center;
+    column-gap: 10px;
 }
-.icons span{
-    color: white;
+.icons{
+    font-size: 16px;
+    color: #dddddd;
+    font-weight: 400;
+    font-family: "Inter", sans-serif;
+
+
 }
 
 /* Headerpart end  */
