@@ -4,6 +4,8 @@
     padding: 0;
     box-sizing: border-box;
     outline: 0;
+    font-family: "Inter", sans-serif;
+
 }
 ul,
 ol{
@@ -11,59 +13,149 @@ ol{
 }
 a{
     text-decoration: none;
+    display:inline-block;
 }
 .container{
     width: 1320px;
     margin: 0 auto;
 }
+h1,h2,h3,h4,h5,h6,p{
+    margin:0;
+    padding:0;
+    line-height:0.8;
+}
 
 /* All common css end  */
 
 /* Headerpart start  */
-.headerPart{
-    padding: 40px 0;
-    background-color: rgb(17, 16, 16);
+#headerPart{
+    padding: 30px 0;
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
 }
-
-.mainflex{
-display: flex;
-justify-content: space-between;
-align-items: center;
-}
-
-.logo{
-    width: 20%;
-}
-.menu{
-    width:60%;
-    
-}
-.icons{
-    width: 20%;
+.mainFlex{
+    display:flex;
+    align-items: center;
 }
 .menu ul{
-    display: flex;
-    justify-content: space-around;
-    column-gap: 35px;
+    display:flex;
+    column-gap:35px;
 }
 .menu ul li a{
-    font-size: 16px;
-    color: #dddddd;
-    font-weight: 400;
-    font-family: "Inter", sans-serif;
+    font-size:16px;
+    font-weight:400;
+    color:#dddddd;
 
+}
+.logo{
+    width:15%;
+}
+.menu{
+    width:70%;
 }
 .icons{
-    display: flex;
-    align-items: center;
-    column-gap: 10px;
+    width:15%;
 }
 .icons{
-    font-size: 16px;
-    color: #dddddd;
-    font-weight: 400;
-    font-family: "Inter", sans-serif;
+    color:#dddddd;
+    display:flex;
+    align-items:center;
+    column-gap:15px;
+    font-size:25px;
+}
+.icons span{
+    font-size:16px;
+    font-weight:400;
+    font-size:14px;
+}
 
+
+.iconsFlex{
+    display:flex;
+    column-gap:5px;
+    align-items:center;
+    font-size:14px;
+}
+.iconsFlex i{
+    font-size:14px;
+}
+/* Header Part end  */
+/* Banner Part Start  */
+#bannerPart{
+    background: url(../images/banner\ .png);
+    padding-top:354px;
+    padding-bottom:100px;
+    background-repeat:no repeat;
+    background-size:cover;
+    background-position:center;
+}
+.bannerContent{
+    color:#fff;
+}
+.bannerContent h4{
+    font-size:27px;
+    font-weight:400;
+}
+.bannerContent h1{
+    font-size:60;
+    font-weight:600;
+    padding-top:30px;
+    padding-bottom:140px;
+    position:relative;
+}
+.bannerContent h1:before{
+    height:5px;
+    width:90px;
+    content: "";
+    position:absultute;
+    background:rgb(245, 243, 243);
+    top:76px;
+    left:520px;
+}
+.bannerContent a{
+    font-size:16px;
+    font-weight:400;
+    color:#000;
+    padding: 10px 15px;
+    background-color: #ddd;
 
 }
-/* Headerpart end  */
+.bannerIcons{
+    display:flex;
+    align-items:center;
+    column-gap:5px;
+    color:#fff;
+    margin-top:295px;
+}
+.bannerIcons i{
+    font-size:35px;
+}
+/* Banner Part end  */
+
+.nextpage{
+    position:relative;
+}
+.shape:before{
+    background-color:red;
+    position: absolute;
+    height: 3px;
+    width:300px;
+    content:"";
+    top:0;
+    left:0;
+
+}
+.shape:after{
+    background-color:red;
+    position: absolute;
+    height: 300px;
+    width:3px;
+    content:"";
+    top:0;
+    left:0;
+
+}
+
+
